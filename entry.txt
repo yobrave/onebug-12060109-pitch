@@ -1,0 +1,4 @@
+Ledger of Small Crimes
+You play a mild-mannered village accountant who fudges exactly one ledger entry per day, and the town re-audits reality around every lie.
+First thirty seconds: you change "one broken window" to "no broken window" and watch the window unbreak — along with the debt collector who now never existed and the neighbour who still remembers paying him.
+Every run diverges because each falsified entry also silently rewrites one random unrelated ledger line, so every playthrough grows a different web of cover-ups and the collapse order is never the same.
